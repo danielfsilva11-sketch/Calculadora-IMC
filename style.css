@@ -1,0 +1,54 @@
+body{
+    font-family: monospace;
+    background-color: black;
+    color: white;
+}
+.container{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin: 12px;
+    padding: 10px;
+    border-radius: 12px;
+    border: 3px solid rgb(255, 255, 255);
+}
+
+input{
+    margin: 10px;
+    padding: 5px;
+    font-family: monospace;
+    font-display: auto;
+    border-radius: 12px;
+    border-radius: 33px;
+    border-color: rgb(255, 255, 255);
+}
+input:focus{
+    outline: none;
+    border-color: rgb(255, 2, 2);
+    font-family: monospace;
+}
+label{
+    font-family: monospace;
+    font-size: 20px;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+button{
+    margin: 10px;
+    padding: 5px;
+    font-family: monospace;
+    font-display: auto;
+    border-radius: 12px;
+    border-radius: 33px;
+    border-color: rgb(231, 16, 16);
+}
+p{
+    font-family: monospace;
+    font-size: 20px;
+    color: whitesmoke;
+}
+
+
